@@ -1,0 +1,55 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+.envrc
+.direnv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Data stores
+data/
+*.db
+*.sqlite3
+*.log
+
+# Reports
+scripts/reports/*.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing / linting caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+
+# Documentation build
+site/
+
+# Internal development notes (kept locally, not distributed)
+architecture_design.md
+NEXT_STEPS.md
+ressources/
